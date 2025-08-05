@@ -1,0 +1,37 @@
+
+<% include('../layouts/header.ejs') %>
+
+<link rel="stylesheet" href="/styles/registration.css">
+
+<h1>User registration Form</h1>
+
+<form action="" method="post" enctype="multipart/form-data" onsubmit=" checkPassword(event)" id="myForm">
+    <input type="text" name="name" placeholder="Enter Name" id="name" required>
+    <br><br>
+    <input type="email" name="email" placeholder="Enter Email" required>
+    <br><br>
+    <input type="text" name="mno" placeholder="Mobile Number" required>
+    <br><br>
+    <!-- <input type="file" name="image" required>
+    <br><br> -->
+    <input type="password" name="password" placeholder="Enter Password" id="password" required>
+    <br><br>
+    <p style="color: rgb(22, 15, 232);" id="message"></p>
+    <input type="submit" value="Register">
+</form>
+
+
+
+<%
+
+    if(typeof message !== 'undefined'){
+        %>
+          <p class="msg" style="color: green;"><%= message %></p>
+        <%
+    }
+
+%>
+
+<script src="/validation.js"></script>
+
+<% include('../layouts/footer.ejs') %>

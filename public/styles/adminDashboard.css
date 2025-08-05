@@ -1,0 +1,108 @@
+/* adminDashboard.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Styles for button */
+.btn {
+    display: block;
+    width: 200px;
+    margin: 20px auto; /* Center align the button */
+    padding: 10px 20px;
+    background-color: #007bff; /* Blue color for button */
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.searchbar {
+    width: 70%;
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.search-btn {
+    width: 25%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: #45a049;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+@media only screen and (max-width: 768px) {
+    form {
+        padding: 10px;
+    }
+    
+    .searchbar {
+        width: 60%;
+    }
+    
+    .search-btn {
+        width: 35%;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .searchbar {
+        width: 50%;
+    }
+    
+    .search-btn {
+        width: 40%;
+    }
+}

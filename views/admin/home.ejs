@@ -1,0 +1,25 @@
+<% include("../layouts/header.ejs") %>
+
+<link rel="stylesheet" href="/styles/adminHome.css">
+
+<h1> Welcome, <%= admin.name %> </h1>
+
+<a class="btn"  href="/admin/dashboard">Dashboard</a>
+
+<table style="width: 50%;">
+
+    <tr>
+        <td>Email</td>
+        <td><%= admin.email %></td>
+    </tr>
+    <tr>
+        <td>Mobile</td>
+        <td><%= admin.mobile %></td>
+    </tr>
+
+</table>
+
+<a class="btn" href="/admin/logout">Logout</a>
+
+<% include("../layouts/footer.ejs") %>
+ 
